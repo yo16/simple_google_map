@@ -1,0 +1,31 @@
+{
+  "name": "simple_google_map",
+  "version": "1.0.0",
+  "description": "アイコンなしのgoogle mapを表示する",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --loader ts-node/esm src/server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yo16/simple_google_map.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/yo16/simple_google_map/issues"
+  },
+  "homepage": "https://github.com/yo16/simple_google_map#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.4",
+    "@types/node": "^24.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
